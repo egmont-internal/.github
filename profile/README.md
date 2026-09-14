@@ -1,7 +1,7 @@
 
-# 👋 Welcome to Egmont-Internal
+# 👋 Welcome to Egmont-Collab
 
-**Egmont-Internal** is a shared space for tools, libraries, and projects built **by Egmont, for Egmont** — open for contributions from all companies, divisions and teams.
+**Egmont-Collab** is a shared space for tools, libraries, and projects built **by Egmont, for Egmont** — open for contributions from all companies, divisions and teams.
 
 ## 🎯 Purpose
 
